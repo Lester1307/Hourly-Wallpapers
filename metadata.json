@@ -1,0 +1,6 @@
+{
+  "name": "Hourly Wallpapers",
+  "description": "A beautifully crafted, premium dark theme wallpaper application where elegant Full HD wallpapers arrive every hour, featuring direct home/lockscreen setting, categorization, history, and offline downloads.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
